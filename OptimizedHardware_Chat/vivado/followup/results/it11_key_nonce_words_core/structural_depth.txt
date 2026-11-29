@@ -1,0 +1,1 @@
+FFs checked: 942; maximum structural register-to-register primitive levels: 8; example endpoint: ybit_q_reg

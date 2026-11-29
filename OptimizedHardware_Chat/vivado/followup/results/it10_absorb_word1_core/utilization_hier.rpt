@@ -1,0 +1,29 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Nov 29 18:46:59 2026
+| Host         : ad5d0d9b627c running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_utilization -hierarchical -file /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/vivado/followup/results/it10_absorb_word1_core/utilization_hier.rpt
+| Design       : crypto_core_2pass_opt
+| Device       : xc7a12tcsg325-3
+| Speed File   : -3
+| Design State : Routed
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------------+--------+------------+------------+---------+------+-----+--------+--------+------------+
+|        Instance       | Module | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++-----------------------+--------+------------+------------+---------+------+-----+--------+--------+------------+
+| crypto_core_2pass_opt |  (top) |       1295 |       1295 |       0 |    0 | 942 |      0 |      0 |          0 |
++-----------------------+--------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

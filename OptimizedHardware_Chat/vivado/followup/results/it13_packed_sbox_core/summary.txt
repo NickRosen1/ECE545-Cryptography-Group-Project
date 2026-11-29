@@ -1,0 +1,2 @@
+design=it13_packed_sbox top=core LUTs=1185 FFs=942 slices=383 latches=0
+period=10.0ns WNS=3.093ns WHS=0.096ns Fmax=144.8MHz

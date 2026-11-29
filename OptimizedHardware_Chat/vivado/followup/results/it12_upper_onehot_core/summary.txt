@@ -1,0 +1,2 @@
+design=it12_upper_onehot top=core LUTs=1288 FFs=942 slices=410 latches=0
+period=10.0ns WNS=2.760ns WHS=0.096ns Fmax=138.1MHz

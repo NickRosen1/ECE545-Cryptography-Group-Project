@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/round_sim/original_round.sv" into library work
+INFO: [VRFC 10-311] analyzing module original_round
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/iterations/it13_packed_sbox/asconp.sv" into library work
+INFO: [VRFC 10-311] analyzing module asconp_sv
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/tb_packed_round.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_packed_round

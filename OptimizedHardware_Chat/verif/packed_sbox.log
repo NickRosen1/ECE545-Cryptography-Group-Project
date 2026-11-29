@@ -1,0 +1,34 @@
+built /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/replay/build/it13_packed_sbox/replay
+traces/official_mode0.trc: 269953 cycles, 269952 checked, 3564 output words, 2268 FIFO words, 324 tag checks (0 rejected) -> PASS (0 mismatches)
+traces/official_mode0.trc: 269953 cycles, 269952 checked, 3564 output words, 2268 FIFO words, 324 tag checks (0 rejected) -> PASS (0 mismatches)
+it13_packed_sbox official_mode0: all outputs identical to iteration 7
+traces/official_mode1.trc: 301120 cycles, 301119 checked, 3564 output words, 2268 FIFO words, 324 tag checks (0 rejected) -> PASS (0 mismatches)
+traces/official_mode1.trc: 301120 cycles, 301119 checked, 3564 output words, 2268 FIFO words, 324 tag checks (0 rejected) -> PASS (0 mismatches)
+it13_packed_sbox official_mode1: all outputs identical to iteration 7
+traces/extended_mode0.trc: 212816 cycles, 212815 checked, 6298 output words, 5766 FIFO words, 155 tag checks (0 rejected) -> PASS (0 mismatches)
+traces/extended_mode0.trc: 212816 cycles, 212815 checked, 6298 output words, 5766 FIFO words, 155 tag checks (0 rejected) -> PASS (0 mismatches)
+it13_packed_sbox extended_mode0: all outputs identical to iteration 7
+traces/extended_mode1.trc: 243477 cycles, 243476 checked, 6298 output words, 5766 FIFO words, 155 tag checks (0 rejected) -> PASS (0 mismatches)
+traces/extended_mode1.trc: 243477 cycles, 243476 checked, 6298 output words, 5766 FIFO words, 155 tag checks (0 rejected) -> PASS (0 mismatches)
+it13_packed_sbox extended_mode1: all outputs identical to iteration 7
+traces/badtag_official_mode0.trc: 269952 cycles, 269951 checked, 3564 output words, 2268 FIFO words, 324 tag checks (18 rejected) -> PASS (0 mismatches)
+traces/badtag_official_mode0.trc: 269952 cycles, 269951 checked, 3564 output words, 2268 FIFO words, 324 tag checks (18 rejected) -> PASS (0 mismatches)
+it13_packed_sbox badtag_official_mode0: all outputs identical to iteration 7
+traces/badtag_official_mode1.trc: 301119 cycles, 301118 checked, 3564 output words, 2268 FIFO words, 324 tag checks (18 rejected) -> PASS (0 mismatches)
+traces/badtag_official_mode1.trc: 301119 cycles, 301118 checked, 3564 output words, 2268 FIFO words, 324 tag checks (18 rejected) -> PASS (0 mismatches)
+it13_packed_sbox badtag_official_mode1: all outputs identical to iteration 7
+traces/badtag_ext0_mode0.trc: 212815 cycles, 212814 checked, 6298 output words, 5766 FIFO words, 155 tag checks (1 rejected) -> PASS (0 mismatches)
+traces/badtag_ext0_mode0.trc: 212815 cycles, 212814 checked, 6298 output words, 5766 FIFO words, 155 tag checks (1 rejected) -> PASS (0 mismatches)
+it13_packed_sbox badtag_ext0_mode0: all outputs identical to iteration 7
+traces/badtag_ext1_mode0.trc: 5330 cycles, 5329 checked, 0 output words, 12 FIFO words, 1 tag checks (1 rejected) -> PASS (0 mismatches)
+traces/badtag_ext1_mode0.trc: 5330 cycles, 5329 checked, 0 output words, 12 FIFO words, 1 tag checks (1 rejected) -> PASS (0 mismatches)
+it13_packed_sbox badtag_ext1_mode0: all outputs identical to iteration 7
+traces/badtag_ext3_mode0.trc: 7029 cycles, 7028 checked, 50 output words, 50 FIFO words, 3 tag checks (1 rejected) -> PASS (0 mismatches)
+traces/badtag_ext3_mode0.trc: 7029 cycles, 7028 checked, 50 output words, 50 FIFO words, 3 tag checks (1 rejected) -> PASS (0 mismatches)
+it13_packed_sbox badtag_ext3_mode0: all outputs identical to iteration 7
+traces/badtag_ext6_mode0.trc: 9886 cycles, 9885 checked, 103 output words, 126 FIFO words, 6 tag checks (1 rejected) -> PASS (0 mismatches)
+traces/badtag_ext6_mode0.trc: 9886 cycles, 9885 checked, 103 output words, 126 FIFO words, 6 tag checks (1 rejected) -> PASS (0 mismatches)
+it13_packed_sbox badtag_ext6_mode0: all outputs identical to iteration 7
+traces/badtag_ext10_mode0.trc: 15221 cycles, 15220 checked, 197 output words, 432 FIFO words, 10 tag checks (1 rejected) -> PASS (0 mismatches)
+traces/badtag_ext10_mode0.trc: 15221 cycles, 15220 checked, 197 output words, 432 FIFO words, 10 tag checks (1 rejected) -> PASS (0 mismatches)
+it13_packed_sbox badtag_ext10_mode0: all outputs identical to iteration 7

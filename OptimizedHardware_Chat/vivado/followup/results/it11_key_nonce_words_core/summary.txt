@@ -1,0 +1,2 @@
+design=it11_key_nonce_words top=core LUTs=1279 FFs=942 slices=403 latches=0
+period=10.0ns WNS=2.813ns WHS=0.096ns Fmax=139.1MHz

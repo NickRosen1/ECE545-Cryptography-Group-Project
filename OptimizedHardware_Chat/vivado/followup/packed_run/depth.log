@@ -1,0 +1,102 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 24-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sun Nov 29 18:54:02 2026
+# Process ID         : 27102
+# Current directory  : /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/vivado/followup/packed_run
+# Command line       : vivado -mode batch -source ../check_depth.tcl -log depth.log -journal depth.jou -tclargs ../results/it13_packed_sbox_core
+# Log file           : /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/vivado/followup/packed_run/depth.log
+# Journal file       : /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/vivado/followup/packed_run/depth.jou
+# Running On         : ad5d0d9b627c
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : VirtualApple @ 2.50GHz
+# CPU Frequency      : 2502.057 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 8
+# Host memory        : 8215 MB
+# Swap memory        : 1073 MB
+# Total Virtual      : 9288 MB
+# Available Virtual  : 6947 MB
+#-----------------------------------------------------------
+source ../check_depth.tcl
+# proc reg_depth {cell} {
+#     global depth
+#     if {[info exists depth($cell)]} {return $depth($cell)}
+#     set kind [get_property REF_NAME $cell]
+#     if {[string match FD* $kind]} {return 0}
+#     if {$kind in {VCC GND}} {return -1}
+#     if {![regexp {^(LUT[1-6](_2)?|MUXF[78]|CARRY4|INV)$} $kind]} {
+#         error "Unexpected primitive $cell ($kind)"
+#     }
+#     set best -1
+#     foreach src [input_drivers $cell] {
+#         set d [reg_depth $src]
+#         if {$d >= 0} {set best [expr {max($best, 1+$d)}]}
+#     }
+#     set depth($cell) $best
+#     return $best
+# }
+# proc input_drivers {cell} {
+#     set inputs [get_pins -quiet -of_objects $cell -filter {DIRECTION == IN && REF_PIN_NAME != C}]
+#     set nets [get_nets -quiet -of_objects $inputs]
+#     set drivers [get_pins -quiet -leaf -of_objects $nets -filter {DIRECTION == OUT}]
+#     return [get_cells -quiet -of_objects $drivers]
+# }
+# foreach dir $argv {
+#     open_checkpoint [file join $dir routed.dcp]
+#     unset -nocomplain depth
+#     set best -1
+#     set endpoint ""
+#     set regs [get_cells -hier -filter {IS_PRIMITIVE && REF_NAME =~ FD*}]
+#     foreach reg $regs {
+#         foreach src [input_drivers $reg] {
+#             set d [reg_depth $src]
+#             if {$d > $best} {set best $d; set endpoint $reg}
+#         }
+#     }
+#     set f [open [file join $dir structural_depth.txt] w]
+#     puts $f "FFs checked: [llength $regs]; maximum structural register-to-register primitive levels: $best; example endpoint: $endpoint"
+#     close $f
+#     close_design
+# }
+Command: open_checkpoint ../results/it13_packed_sbox_core/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 1949.508 ; gain = 8.957 ; free physical = 3152 ; free virtual = 6258
+INFO: [Device 21-403] Loading part xc7a12tcsg325-3
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2411.238 ; gain = 0.066 ; free physical = 2686 ; free virtual = 5798
+INFO: [Netlist 29-17] Analyzing 151 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2483.590 ; gain = 0.195 ; free physical = 2588 ; free virtual = 5704
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.840 ; gain = 0.008 ; free physical = 2027 ; free virtual = 5145
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3049.855 ; gain = 0.004 ; free physical = 2027 ; free virtual = 5145
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.871 ; gain = 0.008 ; free physical = 2027 ; free virtual = 5144
+Read placeStorage: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3069.074 ; gain = 19.188 ; free physical = 2027 ; free virtual = 5144
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3069.113 ; gain = 0.004 ; free physical = 2027 ; free virtual = 5144
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3069.406 ; gain = 0.293 ; free physical = 2027 ; free virtual = 5145
+Read Physdb Files: Time (s): cpu = 00:00:00.16 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3069.418 ; gain = 19.629 ; free physical = 2027 ; free virtual = 5145
+Restored from archive | CPU: 0.220000 secs | Memory: 2.868523 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.2 ; elapsed = 00:00:00.19 . Memory (MB): peak = 3069.422 ; gain = 25.598 ; free physical = 2027 ; free virtual = 5145
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3069.691 ; gain = 0.000 ; free physical = 2027 ; free virtual = 5144
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 128 instances were transformed.
+  LUT6_2 => LUT6_2 (LUT5, LUT6): 128 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:35 ; elapsed = 00:00:20 . Memory (MB): peak = 3071.980 ; gain = 1136.457 ; free physical = 2021 ; free virtual = 5139
+INFO: [Common 17-206] Exiting Vivado at Sun Nov 29 18:54:31 2026...

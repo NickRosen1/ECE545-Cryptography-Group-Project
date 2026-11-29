@@ -1,0 +1,2 @@
+design=it10_absorb_word1 top=core LUTs=1295 FFs=942 slices=417 latches=0
+period=10.0ns WNS=2.962ns WHS=0.094ns Fmax=142.1MHz

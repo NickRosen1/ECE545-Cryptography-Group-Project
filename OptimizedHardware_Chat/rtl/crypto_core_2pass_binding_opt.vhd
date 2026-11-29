@@ -1,0 +1,1 @@
+../../OptimizedHardware/rtl/crypto_core_2pass_binding_opt.vhd

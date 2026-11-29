@@ -1,0 +1,2 @@
+design=opt top=core LUTs=1225 FFs=942 slices=389 latches=0
+period=10.0ns WNS=3.085ns WHS=0.096ns Fmax=144.6MHz

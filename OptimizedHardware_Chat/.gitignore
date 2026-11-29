@@ -1,0 +1,10 @@
+# Rebuildable simulation inputs and compiler output
+verif/golden/build/
+verif/replay/build/
+verif/traces/
+
+# Machine-specific Vivado state
+vivado/.Xil/
+vivado/*.jou
+vivado/*.backup.*
+vivado/results/*/routed.dcp

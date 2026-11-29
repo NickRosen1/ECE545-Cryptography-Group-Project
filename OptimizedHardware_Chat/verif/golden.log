@@ -1,0 +1,46 @@
+GHDL exit code 0; trace 269953 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/official_mode0.trc
+[PASS] Simulation completed in 269948 cycles.
+GHDL exit code 0; trace 212816 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/extended_mode0.trc
+[PASS] Simulation completed in 212811 cycles.
+GHDL exit code 1; trace 269952 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/badtag_official_mode0.trc
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:594:29:@2496050ns:(report error):  [FAILED] Testcase #599 failed!
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:594:29:@2518990ns:(report error):  [FAILED] Testcase #605 failed!
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:594:29:@2609590ns:(report error):  [FAILED] Testcase #627 failed!
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:594:29:@2686590ns:(report error):  [FAILED] Testcase #645 failed!
+[FAIL] Simulation completed in 269948 cycles.
+GHDL exit code 0; trace 301120 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/official_mode1.trc
+[PASS] Simulation completed in 301115 cycles.
+GHDL exit code 0; trace 243477 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/extended_mode1.trc
+[PASS] Simulation completed in 243472 cycles.
+GHDL exit code 1; trace 301119 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/badtag_official_mode1.trc
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:594:29:@2783540ns:(report error):  [FAILED] Testcase #599 failed!
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:594:29:@2809300ns:(report error):  [FAILED] Testcase #605 failed!
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:594:29:@2910400ns:(report error):  [FAILED] Testcase #627 failed!
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:594:29:@2996730ns:(report error):  [FAILED] Testcase #645 failed!
+[FAIL] Simulation completed in 301115 cycles.
+GHDL exit code 1; trace 212815 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/badtag_ext0_mode0.trc
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:594:29:@1312850ns:(report error):  [FAILED] Testcase #187 failed!
+[FAIL] Simulation completed in 212811 cycles.
+GHDL exit code 1; trace 5330 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/badtag_ext1_mode0.trc
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:282:17:@53290ns:(assertion failure): [FAIL] Timeout after 5000 cycles!
+in process .lwc_tb(tb).timeout_watchdog_process
+  from: process work.lwc_tb(tb).timeout_watchdog_process at LWC_TB.vhd:282
+GHDL exit code 1; trace 7029 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/badtag_ext3_mode0.trc
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:282:17:@70280ns:(assertion failure): [FAIL] Timeout after 5000 cycles!
+in process .lwc_tb(tb).timeout_watchdog_process
+  from: process work.lwc_tb(tb).timeout_watchdog_process at LWC_TB.vhd:282
+GHDL exit code 1; trace 9886 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/badtag_ext6_mode0.trc
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:282:17:@98850ns:(assertion failure): [FAIL] Timeout after 5000 cycles!
+in process .lwc_tb(tb).timeout_watchdog_process
+  from: process work.lwc_tb(tb).timeout_watchdog_process at LWC_TB.vhd:282
+GHDL exit code 1; trace 15221 cycles -> /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces/badtag_ext10_mode0.trc
+/home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/hardware/LWC_tb/LWC_TB.vhd:282:17:@152200ns:(assertion failure): [FAIL] Timeout after 5000 cycles!
+in process .lwc_tb(tb).timeout_watchdog_process
+  from: process work.lwc_tb(tb).timeout_watchdog_process at LWC_TB.vhd:282
+
+Golden traces written to /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/verif/traces.
+official_* and extended_* must say [PASS]; badtag_* fail on purpose (forged tags).
+traces/official_mode0.trc.log
+traces/official_mode1.trc.log
+traces/extended_mode0.trc.log
+traces/extended_mode1.trc.log

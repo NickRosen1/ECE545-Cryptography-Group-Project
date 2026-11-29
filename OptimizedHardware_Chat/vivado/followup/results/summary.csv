@@ -1,0 +1,5 @@
+design,top,LUTs,FFs,slices,latches,period_ns,WNS_ns,WHS_ns,Fmax_MHz,vivado
+it10_absorb_word1,core,1295,942,417,0,10.0,2.962,0.094,142.1,2026.1
+it11_key_nonce_words,core,1279,942,403,0,10.0,2.813,0.096,139.1,2026.1
+it12_upper_onehot,core,1288,942,410,0,10.0,2.760,0.096,138.1,2026.1
+it13_packed_sbox,core,1185,942,383,0,10.0,3.093,0.096,144.8,2026.1

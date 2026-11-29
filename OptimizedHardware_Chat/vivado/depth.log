@@ -1,0 +1,137 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 24-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sun Nov 29 18:39:25 2026
+# Process ID         : 9260
+# Current directory  : /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/vivado
+# Command line       : vivado -mode batch -source check_depth.tcl -log depth.log -journal depth.jou -tclargs results/it7_with_shared_outputs_core results/opt_core
+# Log file           : /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/vivado/depth.log
+# Journal file       : /home/user/ece545GroupProject/ECE545-Cryptography-Group-Project/OptimizedHardware_Chat/vivado/depth.jou
+# Running On         : ad5d0d9b627c
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : VirtualApple @ 2.50GHz
+# CPU Frequency      : 2502.057 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 8
+# Host memory        : 8215 MB
+# Swap memory        : 1073 MB
+# Total Virtual      : 9288 MB
+# Available Virtual  : 6909 MB
+#-----------------------------------------------------------
+source check_depth.tcl
+# proc reg_depth {cell} {
+#     global depth
+#     if {[info exists depth($cell)]} {return $depth($cell)}
+#     set kind [get_property REF_NAME $cell]
+#     if {[string match FD* $kind]} {return 0}
+#     if {$kind in {VCC GND}} {return -1}
+#     if {![regexp {^(LUT[1-6]|MUXF[78]|CARRY4|INV)$} $kind]} {
+#         error "Unexpected primitive $cell ($kind)"
+#     }
+#     set best -1
+#     foreach src [input_drivers $cell] {
+#         set d [reg_depth $src]
+#         if {$d >= 0} {set best [expr {max($best, 1+$d)}]}
+#     }
+#     set depth($cell) $best
+#     return $best
+# }
+# proc input_drivers {cell} {
+#     set inputs [get_pins -quiet -of_objects $cell -filter {DIRECTION == IN && REF_PIN_NAME != C}]
+#     set nets [get_nets -quiet -of_objects $inputs]
+#     set drivers [get_pins -quiet -leaf -of_objects $nets -filter {DIRECTION == OUT}]
+#     return [get_cells -quiet -of_objects $drivers]
+# }
+# foreach dir $argv {
+#     open_checkpoint [file join $dir routed.dcp]
+#     unset -nocomplain depth
+#     set best -1
+#     set endpoint ""
+#     set regs [get_cells -hier -filter {IS_PRIMITIVE && REF_NAME =~ FD*}]
+#     foreach reg $regs {
+#         foreach src [input_drivers $reg] {
+#             set d [reg_depth $src]
+#             if {$d > $best} {set best $d; set endpoint $reg}
+#         }
+#     }
+#     set f [open [file join $dir structural_depth.txt] w]
+#     puts $f "FFs checked: [llength $regs]; maximum structural register-to-register primitive levels: $best; example endpoint: $endpoint"
+#     close $f
+#     close_design
+# }
+Command: open_checkpoint results/it7_with_shared_outputs_core/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 1949.488 ; gain = 8.957 ; free physical = 3261 ; free virtual = 6226
+INFO: [Device 21-403] Loading part xc7a12tcsg325-3
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2411.039 ; gain = 0.059 ; free physical = 2775 ; free virtual = 5772
+INFO: [Netlist 29-17] Analyzing 23 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'crypto_core_2pass_opt' is not ideal for floorplanning, since the cellview 'crypto_core_2pass_opt' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2482.145 ; gain = 0.199 ; free physical = 2662 ; free virtual = 5665
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3046.082 ; gain = 0.012 ; free physical = 2088 ; free virtual = 5099
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3046.098 ; gain = 0.004 ; free physical = 2088 ; free virtual = 5099
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3046.113 ; gain = 0.008 ; free physical = 2088 ; free virtual = 5099
+Read placeStorage: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3065.316 ; gain = 19.188 ; free physical = 2088 ; free virtual = 5099
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3065.355 ; gain = 0.004 ; free physical = 2088 ; free virtual = 5099
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3065.648 ; gain = 0.293 ; free physical = 2092 ; free virtual = 5104
+Read Physdb Files: Time (s): cpu = 00:00:00.16 ; elapsed = 00:00:00.16 . Memory (MB): peak = 3065.660 ; gain = 19.629 ; free physical = 2092 ; free virtual = 5104
+Restored from archive | CPU: 0.230000 secs | Memory: 2.897118 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.21 ; elapsed = 00:00:00.21 . Memory (MB): peak = 3065.664 ; gain = 25.598 ; free physical = 2092 ; free virtual = 5104
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3065.934 ; gain = 0.000 ; free physical = 2092 ; free virtual = 5103
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:38 ; elapsed = 00:00:23 . Memory (MB): peak = 3068.211 ; gain = 1132.707 ; free physical = 2101 ; free virtual = 5113
+Command: open_checkpoint results/opt_core/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3068.211 ; gain = 0.000 ; free physical = 2097 ; free virtual = 5111
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3068.211 ; gain = 0.000 ; free physical = 2097 ; free virtual = 5111
+INFO: [Netlist 29-17] Analyzing 24 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'crypto_core_2pass_opt' is not ideal for floorplanning, since the cellview 'crypto_core_2pass_opt' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3068.211 ; gain = 0.000 ; free physical = 2093 ; free virtual = 5109
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3094.246 ; gain = 0.000 ; free physical = 2080 ; free virtual = 5101
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3094.246 ; gain = 0.000 ; free physical = 2079 ; free virtual = 5101
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3094.246 ; gain = 0.000 ; free physical = 2079 ; free virtual = 5101
+Read placeStorage: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3094.246 ; gain = 0.000 ; free physical = 2079 ; free virtual = 5101
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3094.246 ; gain = 0.000 ; free physical = 2079 ; free virtual = 5101
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3094.246 ; gain = 0.000 ; free physical = 2079 ; free virtual = 5101
+Read Physdb Files: Time (s): cpu = 00:00:00.13 ; elapsed = 00:00:00.11 . Memory (MB): peak = 3094.246 ; gain = 0.000 ; free physical = 2079 ; free virtual = 5101
+Restored from archive | CPU: 0.140000 secs | Memory: 1.757782 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.13 ; elapsed = 00:00:00.11 . Memory (MB): peak = 3094.246 ; gain = 0.000 ; free physical = 2079 ; free virtual = 5101
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3094.246 ; gain = 0.000 ; free physical = 2079 ; free virtual = 5100
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 3094.246 ; gain = 26.035 ; free physical = 2077 ; free virtual = 5098
+INFO: [Common 17-206] Exiting Vivado at Sun Nov 29 18:40:14 2026...

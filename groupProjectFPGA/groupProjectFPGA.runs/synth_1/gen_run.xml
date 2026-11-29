@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <GenRun Id="synth_1" LaunchPart="xc7a12tcsg325-3" LaunchTime="1795567526">
-  <File Type="VDS-TIMING-PB" Name="CryptoCore_2pass_timing_summary_synth.pb"/>
-  <File Type="VDS-TIMINGSUMMARY" Name="CryptoCore_2pass_timing_summary_synth.rpt"/>
   <File Type="RDS-DCP" Name="CryptoCore_2pass.dcp"/>
-  <File Type="RDS-UTIL-PB" Name="CryptoCore_2pass_utilization_synth.pb"/>
-  <File Type="RDS-UTIL" Name="CryptoCore_2pass_utilization_synth.rpt"/>
-  <File Type="RDS-PROPCONSTRS" Name="CryptoCore_2pass_drc_synth.rpt"/>
   <File Type="RDS-RDS" Name="CryptoCore_2pass.vds"/>
-  <File Type="REPORTS-TCL" Name="CryptoCore_2pass_reports.tcl"/>
+  <File Type="RDS-UTIL" Name="CryptoCore_2pass_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="CryptoCore_2pass_utilization_synth.pb"/>
   <File Type="PA-TCL" Name="CryptoCore_2pass.tcl"/>
+  <File Type="REPORTS-TCL" Name="CryptoCore_2pass_reports.tcl"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PPRDIR/../SystemVerilogHardware/rtl/asconp.sv">

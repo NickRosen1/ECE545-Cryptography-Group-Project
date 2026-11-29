@@ -1,0 +1,3 @@
+design,top,LUTs,FFs,slices,latches,period_ns,WNS_ns,WHS_ns,Fmax_MHz,vivado
+it7_with_shared_outputs,core,1237,942,390,0,10.0,3.045,0.096,143.8,2026.1
+opt,core,1225,942,389,0,10.0,3.085,0.096,144.6,2026.1

@@ -1,0 +1,28 @@
+This prompt will go from optimizedHardware and see if there are any improvements that could be made.
+
+Original prompt:
+
+Review the ISAP-A-128A hardware in this repository. Determine which RTL changes reduced FPGA area between SystemVerilogHardware/ and OptimizedHardware/, then identify the most promising remaining opportunity to reduce area while preserving cycle-exact behavior. This is a design review. Leave the repository unchanged.
+
+1. Reconstruct the optimization history from the RTL and routed reports.
+
+Start with SystemVerilogHardware/rtl/crypto_core_2pass.sv, OptimizedHardware/rtl/crypto_core_2pass_opt.sv, and the snapshots in OptimizedHardware/iterations/. Read OptimizedHardware/ITERATIONS.md for the parent of each iteration. Several iterations branch, so compare each snapshot with its actual parent. For each distinct change, explain what hardware it altered and show the measured change in routed LUTs, occupied slices, FFs, and timing.
+
+Use the straight SystemVerilog port as the baseline. The project records 1,488 LUTs and 456 slices for that core, versus 1,250 LUTs and 394 slices for iteration 7. Check those figures against the per-design reports in OptimizedHardware/vivado/results/. The collected CSV’s generic “opt” row has older figures, so use the named it7_with_shared_outputs_core reports for the comparison. Keep core-only and wrapper results separate. Explain at least one interaction where a change’s area impact depended on which other changes were present.
+
+2. Inspect iteration 7 for remaining area opportunities.
+
+Read the current core and its asconp.sv round logic alongside the hierarchical utilization and critical-path reports. Trace wide signals from their sources through selection logic to their destination registers or outputs. Look for concrete opportunities such as mutually exclusive operations feeding duplicate logic, wide muxes with redundant inputs, or registers whose values are never needed simultaneously. Treat each as a hypothesis to check against the RTL. Account for existing sharing, and explain what makes any proposed change different from iterations 1–8.
+
+Preserve the external interface, cycle-by-cycle outputs and handshakes, latency, throughput in cycles per byte, backpressure behavior, and authentication-failure handling. Follow the project’s logic-depth constraint and retain setup and hold closure at 100 MHz. Report any tradeoff between LUT count, occupied slices, other FPGA resources, and timing.
+
+3. Return a ranked recommendation and a reproducible first experiment.
+
+Give a compact table of the historical changes, followed by the strongest remaining candidates supported by the evidence. For each candidate, cite the file, signal or RTL block, and relevant report. Describe the proposed rewrite, the hardware it could eliminate, what extra logic it could introduce, and what could make it fail to save area. Clearly label measured results and predictions. If the reports cannot attribute LUTs to a particular expression, say so.
+
+Finish with the single experiment you would run first from iteration 7. Specify the smallest isolated RTL edit, the behavior most at risk, and how to check it using the existing golden-trace flow in OptimizedHardware/verif/. Describe how to compare the candidate against iteration 7 using the same Vivado 2025.1 build settings, xc7a12tcsg325-3 target, 10 ns clock, and top level. Judge area from placed-and-routed utilization, using Yosys estimates only for screening. If you find no credible opportunity, explain which evidence led you to that conclusion.
+
+
+
+Reply:
+Could you do that? I would not like any of the current files to be edited. I would like for edited files to be placed in an OptimizedHardware_Chat folder. I would like for Vivado tests to be ran on it as well.

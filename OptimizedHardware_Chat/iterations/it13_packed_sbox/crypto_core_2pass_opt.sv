@@ -1,0 +1,1 @@
+../../rtl/crypto_core_2pass_opt.sv
