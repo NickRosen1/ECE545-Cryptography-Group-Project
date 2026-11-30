@@ -24,6 +24,8 @@ set runs {
     {it6_no_static_y core}
     {it7_with_shared_outputs core}
     {it8_no_static_y_shared_outputs core}
+    {it13_packed_sbox core}
+    {it13_packed_sbox wrapper}
     {opt core}
     {reference wrapper}
     {baseline wrapper}

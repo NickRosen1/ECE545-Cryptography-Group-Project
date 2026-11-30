@@ -1,0 +1,35 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Mon Nov 30 11:20:44 2026
+| Host         : Neils_Laptop running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/git/ECE545-Cryptography-Group-Project/OptimizedHardware/vivado/results/it13_packed_sbox_wrapper/utilization_hier.rpt
+| Design       : LWC_2pass
+| Device       : xc7a12tcsg325-3
+| Speed File   : -3
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------+-----------------------+------------+------------+---------+------+------+--------+--------+------------+
+|       Instance       |         Module        | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------+-----------------------+------------+------------+---------+------+------+--------+--------+------------+
+| LWC_2pass            |                 (top) |       1437 |       1437 |       0 |    0 | 1022 |      0 |      0 |          0 |
+|   Inst_Cipher        |      CryptoCore_2pass |       1271 |       1271 |       0 |    0 |  942 |      0 |      0 |          0 |
+|     core             | crypto_core_2pass_opt |       1263 |       1263 |       0 |    0 |  942 |      0 |      0 |          0 |
+|       (core)         | crypto_core_2pass_opt |        765 |        765 |       0 |    0 |  942 |      0 |      0 |          0 |
+|       round_function |             asconp_sv |        499 |        499 |       0 |    0 |    0 |      0 |      0 |          0 |
+|   Inst_PostProcessor |         PostProcessor |         57 |         57 |       0 |    0 |   28 |      0 |      0 |          0 |
+|   Inst_PreProcessor  |          PreProcessor |        105 |        105 |       0 |    0 |   32 |      0 |      0 |          0 |
++----------------------+-----------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

@@ -13,7 +13,11 @@ case "$WHICH" in
     opt)      TOP=crypto_core_2pass_opt; SRC=(../rtl/asconp.sv ../rtl/crypto_core_2pass_opt.sv) ;;
     baseline) TOP=crypto_core_2pass_sv;  SRC=(../../SystemVerilogHardware/rtl/asconp.sv ../../SystemVerilogHardware/rtl/crypto_core_2pass.sv) ;;
     it*)      TOP=crypto_core_2pass_opt; SRC=(../rtl/asconp.sv ../iterations/$WHICH/crypto_core_2pass_opt.sv)
-              [ -f "${SRC[1]}" ] || { echo "no snapshot ${SRC[1]}"; exit 2; } ;;
+              [ -f "${SRC[1]}" ] || { echo "no snapshot ${SRC[1]}"; exit 2; }
+              # snapshot-local round (it13) instantiates Xilinx LUT6_2: add a behavioral model
+              if [ -f ../iterations/$WHICH/asconp.sv ]; then
+                  SRC=(lut6_2_model.sv ../iterations/$WHICH/asconp.sv ../iterations/$WHICH/crypto_core_2pass_opt.sv)
+              fi ;;
     *) echo "usage: $0 [opt|baseline|it<N>_<name>]"; exit 2 ;;
 esac
 ls traces/*.trc >/dev/null 2>&1 || { echo "no traces: run ./make_golden_traces.sh first"; exit 2; }

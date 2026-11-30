@@ -66,7 +66,10 @@ proc build_one {design top {period 10.0}} {
         it* {
             set snap [file join $opt iterations $design crypto_core_2pass_opt.sv]
             if {![file exists $snap]} { error "No snapshot $snap" }
-            read_verilog -sv [list [file join $opt rtl asconp.sv] $snap]
+            # A snapshot may carry its own round function (it13: packed S-boxes).
+            set round [file join $opt iterations $design asconp.sv]
+            if {![file exists $round]} { set round [file join $opt rtl asconp.sv] }
+            read_verilog -sv [list $round $snap]
             read_vhdl -vhdl2008 [file join $opt rtl crypto_core_2pass_binding_opt.vhd]
             set core_top crypto_core_2pass_opt
         }
